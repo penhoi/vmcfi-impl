@@ -1,0 +1,460 @@
+Octane Score: 27196
+Richards
+11505 Core language features
+Deltablue
+13574
+Core language features
+Crypto
+18601
+Bit & Math operations
+Raytrace
+31122
+Core language features
+EarleyBoyer
+35193
+Memory & GC
+Regexp
+8974
+Strings & arrays
+Splay
+19379
+Memory & GC
+SplayLatency
+26233
+GC latency
+NavierStokes
+29235
+Strings & arrays
+pdf.js
+27201
+Strings & arrays
+Mandreel
+15028
+Virtual machine
+MandreelLatency
+66469
+Compiler latency
+GB Emulator
+64942
+Virtual machine
+CodeLoad
+29955
+Loading & Parsing
+Box2DWeb
+39884
+Bit & Math operations
+zlib
+65982
+asm.js
+Typescript
+41264
+Virtual machine & GC
+Octane Score: 27014
+Richards
+11406 Core language features
+Deltablue
+13468
+Core language features
+Crypto
+17859
+Bit & Math operations
+Raytrace
+30531
+Core language features
+EarleyBoyer
+35054
+Memory & GC
+Regexp
+8947
+Strings & arrays
+Splay
+18865
+Memory & GC
+SplayLatency
+25728
+GC latency
+NavierStokes
+29028
+Strings & arrays
+pdf.js
+26593
+Strings & arrays
+Mandreel
+14940
+Virtual machine
+MandreelLatency
+71217
+Compiler latency
+GB Emulator
+67740
+Virtual machine
+CodeLoad
+29582
+Loading & Parsing
+Box2DWeb
+38806
+Bit & Math operations
+zlib
+65028
+asm.js
+Typescript
+41025
+Virtual machine & GC
+Octane Score: 26091
+Richards
+11346 Core language features
+Deltablue
+13243
+Core language features
+Crypto
+18420
+Bit & Math operations
+Raytrace
+29688
+Core language features
+EarleyBoyer
+34452
+Memory & GC
+Regexp
+8866
+Strings & arrays
+Splay
+17895
+Memory & GC
+SplayLatency
+24449
+GC latency
+NavierStokes
+27103
+Strings & arrays
+pdf.js
+25658
+Strings & arrays
+Mandreel
+14264
+Virtual machine
+MandreelLatency
+71217
+Compiler latency
+GB Emulator
+66295
+Virtual machine
+CodeLoad
+28327
+Loading & Parsing
+Box2DWeb
+35537
+Bit & Math operations
+zlib
+63700
+asm.js
+Typescript
+36482
+Virtual machine & GC
+Octane Score: 27087
+Richards
+11516 Core language features
+Deltablue
+13376
+Core language features
+Crypto
+18071
+Bit & Math operations
+Raytrace
+30975
+Core language features
+EarleyBoyer
+34385
+Memory & GC
+Regexp
+9001
+Strings & arrays
+Splay
+18906
+Memory & GC
+SplayLatency
+26160
+GC latency
+NavierStokes
+28971
+Strings & arrays
+pdf.js
+26515
+Strings & arrays
+Mandreel
+14837
+Virtual machine
+MandreelLatency
+72249
+Compiler latency
+GB Emulator
+69724
+Virtual machine
+CodeLoad
+29592
+Loading & Parsing
+Box2DWeb
+37152
+Bit & Math operations
+zlib
+65897
+asm.js
+Typescript
+41438
+Virtual machine & GC
+Octane Score: 27118
+Richards
+10961 Core language features
+Deltablue
+13336
+Core language features
+Crypto
+17921
+Bit & Math operations
+Raytrace
+30753
+Core language features
+EarleyBoyer
+35076
+Memory & GC
+Regexp
+9019
+Strings & arrays
+Splay
+19851
+Memory & GC
+SplayLatency
+27442
+GC latency
+NavierStokes
+28999
+Strings & arrays
+pdf.js
+26671
+Strings & arrays
+Mandreel
+14693
+Virtual machine
+MandreelLatency
+68290
+Compiler latency
+GB Emulator
+67473
+Virtual machine
+CodeLoad
+29741
+Loading & Parsing
+Box2DWeb
+37152
+Bit & Math operations
+zlib
+66097
+asm.js
+Typescript
+43696
+Virtual machine & GC
+Octane Score: 27195
+Richards
+11512 Core language features
+Deltablue
+13422
+Core language features
+Crypto
+18046
+Bit & Math operations
+Raytrace
+28285
+Core language features
+EarleyBoyer
+35163
+Memory & GC
+Regexp
+9192
+Strings & arrays
+Splay
+19517
+Memory & GC
+SplayLatency
+27613
+GC latency
+NavierStokes
+29118
+Strings & arrays
+pdf.js
+26749
+Strings & arrays
+Mandreel
+14881
+Virtual machine
+MandreelLatency
+70214
+Compiler latency
+GB Emulator
+69315
+Virtual machine
+CodeLoad
+30486
+Loading & Parsing
+Box2DWeb
+36759
+Bit & Math operations
+zlib
+66557
+asm.js
+Typescript
+42123
+Virtual machine & GC
+Octane Score: 27182
+Richards
+11307 Core language features
+Deltablue
+13567
+Core language features
+Crypto
+18662
+Bit & Math operations
+Raytrace
+31270
+Core language features
+EarleyBoyer
+34798
+Memory & GC
+Regexp
+9092
+Strings & arrays
+Splay
+18955
+Memory & GC
+SplayLatency
+26850
+GC latency
+NavierStokes
+29325
+Strings & arrays
+pdf.js
+26490
+Strings & arrays
+Mandreel
+14925
+Virtual machine
+MandreelLatency
+70214
+Compiler latency
+GB Emulator
+67406
+Virtual machine
+CodeLoad
+30017
+Loading & Parsing
+Box2DWeb
+37078
+Bit & Math operations
+zlib
+67319
+asm.js
+Typescript
+40737
+Virtual machine & GC
+Octane Score: 27568
+Richards
+11403 Core language features
+Deltablue
+13422
+Core language features
+Crypto
+18502
+Bit & Math operations
+Raytrace
+31714
+Core language features
+EarleyBoyer
+35183
+Memory & GC
+Regexp
+9110
+Strings & arrays
+Splay
+19273
+Memory & GC
+SplayLatency
+26392
+GC latency
+NavierStokes
+29176
+Strings & arrays
+pdf.js
+27337
+Strings & arrays
+Mandreel
+15288
+Virtual machine
+MandreelLatency
+76695
+Compiler latency
+GB Emulator
+69861
+Virtual machine
+CodeLoad
+30092
+Loading & Parsing
+Box2DWeb
+37226
+Bit & Math operations
+zlib
+66878
+asm.js
+Typescript
+42816
+Virtual machine & GC
+Octane Score: 27712
+Richards
+11734 Core language features
+Deltablue
+13587
+Core language features
+Crypto
+18868
+Bit & Math operations
+Raytrace
+31598
+Core language features
+EarleyBoyer
+34979
+Memory & GC
+Regexp
+9128
+Strings & arrays
+Splay
+20027
+Memory & GC
+SplayLatency
+27447
+GC latency
+NavierStokes
+29473
+Strings & arrays
+pdf.js
+28758
+Strings & arrays
+Mandreel
+15118
+Virtual machine
+MandreelLatency
+70214
+Compiler latency
+GB Emulator
+68350
+Virtual machine
+CodeLoad
+30491
+Loading & Parsing
+Box2DWeb
+37765
+Bit & Math operations
+zlib
+67290
+asm.js
+Typescript
+42179
+Virtual machine & GC
+

@@ -1,0 +1,390 @@
+This is ApacheBench, Version 2.3 <$Revision: 1807734 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 172.20.32.144 (be patient).....done
+
+
+Server Software:        Apache/2.4.29
+Server Hostname:        172.20.32.144
+Server Port:            80
+
+Document Path:          /index.html
+Document Length:        10918 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.105 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      1119200 bytes
+HTML transferred:       1091800 bytes
+Requests per second:    955.01 [#/sec] (mean)
+Time per request:       10.471 [ms] (mean)
+Time per request:       1.047 [ms] (mean, across all concurrent requests)
+Transfer rate:          10437.96 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    2   1.5      2       6
+Processing:     2    8   3.4     10      11
+Waiting:        1    4   1.7      4       8
+Total:          2   10   3.1     11      14
+
+Percentage of the requests served within a certain time (ms)
+  50%     11
+  66%     12
+  75%     12
+  80%     13
+  90%     13
+  95%     14
+  98%     14
+  99%     14
+ 100%     14 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1807734 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 172.20.32.144 (be patient).....done
+
+
+Server Software:        Apache/2.4.29
+Server Hostname:        172.20.32.144
+Server Port:            80
+
+Document Path:          /index.html
+Document Length:        10918 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.102 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      1119200 bytes
+HTML transferred:       1091800 bytes
+Requests per second:    978.30 [#/sec] (mean)
+Time per request:       10.222 [ms] (mean)
+Time per request:       1.022 [ms] (mean, across all concurrent requests)
+Transfer rate:          10692.53 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    3   1.5      2       6
+Processing:     2    7   3.2      9      11
+Waiting:        1    4   1.6      4       8
+Total:          2   10   2.8     11      14
+
+Percentage of the requests served within a certain time (ms)
+  50%     11
+  66%     11
+  75%     12
+  80%     12
+  90%     13
+  95%     13
+  98%     14
+  99%     14
+ 100%     14 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1807734 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 172.20.32.144 (be patient).....done
+
+
+Server Software:        Apache/2.4.29
+Server Hostname:        172.20.32.144
+Server Port:            80
+
+Document Path:          /index.html
+Document Length:        10918 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.102 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      1119200 bytes
+HTML transferred:       1091800 bytes
+Requests per second:    981.23 [#/sec] (mean)
+Time per request:       10.191 [ms] (mean)
+Time per request:       1.019 [ms] (mean, across all concurrent requests)
+Transfer rate:          10724.53 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    3   1.4      3       6
+Processing:     2    7   2.8      7      11
+Waiting:        1    4   1.4      4       7
+Total:          2   10   2.4     11      13
+
+Percentage of the requests served within a certain time (ms)
+  50%     11
+  66%     11
+  75%     11
+  80%     12
+  90%     12
+  95%     13
+  98%     13
+  99%     13
+ 100%     13 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1807734 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 172.20.32.144 (be patient).....done
+
+
+Server Software:        Apache/2.4.29
+Server Hostname:        172.20.32.144
+Server Port:            80
+
+Document Path:          /index.html
+Document Length:        10918 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.105 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      1119200 bytes
+HTML transferred:       1091800 bytes
+Requests per second:    955.56 [#/sec] (mean)
+Time per request:       10.465 [ms] (mean)
+Time per request:       1.047 [ms] (mean, across all concurrent requests)
+Transfer rate:          10443.94 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    3   1.4      3       6
+Processing:     2    8   3.1      9      12
+Waiting:        1    4   1.4      4       7
+Total:          2   10   2.9     11      14
+
+Percentage of the requests served within a certain time (ms)
+  50%     11
+  66%     12
+  75%     12
+  80%     13
+  90%     13
+  95%     14
+  98%     14
+  99%     14
+ 100%     14 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1807734 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 172.20.32.144 (be patient).....done
+
+
+Server Software:        Apache/2.4.29
+Server Hostname:        172.20.32.144
+Server Port:            80
+
+Document Path:          /index.html
+Document Length:        10918 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.105 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      1119200 bytes
+HTML transferred:       1091800 bytes
+Requests per second:    955.89 [#/sec] (mean)
+Time per request:       10.461 [ms] (mean)
+Time per request:       1.046 [ms] (mean, across all concurrent requests)
+Transfer rate:          10447.53 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    2   1.5      2       6
+Processing:     2    8   3.5     10      11
+Waiting:        1    4   1.7      4       8
+Total:          2   10   3.1     11      14
+
+Percentage of the requests served within a certain time (ms)
+  50%     11
+  66%     12
+  75%     12
+  80%     13
+  90%     14
+  95%     14
+  98%     14
+  99%     14
+ 100%     14 (longest request)
+Benchmark
+	Average number of seconds to run all queries: 1.993 seconds
+	Minimum number of seconds to run all queries: 1.943 seconds
+	Maximum number of seconds to run all queries: 2.162 seconds
+	Number of clients running queries: 50
+	Average number of queries per client: 20
+
+Benchmark
+	Average number of seconds to run all queries: 2.003 seconds
+	Minimum number of seconds to run all queries: 1.947 seconds
+	Maximum number of seconds to run all queries: 2.049 seconds
+	Number of clients running queries: 50
+	Average number of queries per client: 20
+
+Benchmark
+	Average number of seconds to run all queries: 1.983 seconds
+	Minimum number of seconds to run all queries: 1.932 seconds
+	Maximum number of seconds to run all queries: 2.156 seconds
+	Number of clients running queries: 50
+	Average number of queries per client: 20
+
+Benchmark
+	Average number of seconds to run all queries: 2.045 seconds
+	Minimum number of seconds to run all queries: 1.960 seconds
+	Maximum number of seconds to run all queries: 2.101 seconds
+	Number of clients running queries: 50
+	Average number of queries per client: 20
+
+Benchmark
+	Average number of seconds to run all queries: 1.980 seconds
+	Minimum number of seconds to run all queries: 1.942 seconds
+	Maximum number of seconds to run all queries: 2.041 seconds
+	Number of clients running queries: 50
+	Average number of queries per client: 20
+
+Connected to 172.20.32.144.
+220 (vsFTPd 3.0.3)
+331 Please specify the password.
+230 Login successful.
+Remote system type is UNIX.
+Using binary mode to transfer files.
+200 Switching to Binary mode.
+Local directory now /home/yph/Projects/VMCFI/benchmark/server
+250 Delete operation successful.
+local: google-chrome-stable_current_amd64.deb remote: google-chrome-stable_current_amd64.deb
+200 PORT command successful. Consider using PASV.
+150 Ok to send data.
+226 Transfer complete.
+93320612 bytes sent in 7.86 secs (11.3246 MB/s)
+221 Goodbye.
+Connected to 172.20.32.144.
+220 (vsFTPd 3.0.3)
+331 Please specify the password.
+230 Login successful.
+Remote system type is UNIX.
+Using binary mode to transfer files.
+200 Switching to Binary mode.
+Local directory now /home/yph/Projects/VMCFI/benchmark/server
+local: delpkg1 remote: google-chrome-stable_current_amd64.deb
+200 PORT command successful. Consider using PASV.
+150 Opening BINARY mode data connection for google-chrome-stable_current_amd64.deb (93320612 bytes).
+226 Transfer complete.
+93320612 bytes received in 7.94 secs (11.2017 MB/s)
+221 Goodbye.
+Connected to 172.20.32.144.
+220 (vsFTPd 3.0.3)
+331 Please specify the password.
+230 Login successful.
+Remote system type is UNIX.
+Using binary mode to transfer files.
+200 Switching to Binary mode.
+Local directory now /home/yph/Projects/VMCFI/benchmark/server
+250 Delete operation successful.
+local: google-chrome-stable_current_amd64.deb remote: google-chrome-stable_current_amd64.deb
+200 PORT command successful. Consider using PASV.
+150 Ok to send data.
+226 Transfer complete.
+93320612 bytes sent in 7.89 secs (11.2762 MB/s)
+221 Goodbye.
+Connected to 172.20.32.144.
+220 (vsFTPd 3.0.3)
+331 Please specify the password.
+230 Login successful.
+Remote system type is UNIX.
+Using binary mode to transfer files.
+200 Switching to Binary mode.
+Local directory now /home/yph/Projects/VMCFI/benchmark/server
+local: delpkg1 remote: google-chrome-stable_current_amd64.deb
+200 PORT command successful. Consider using PASV.
+150 Opening BINARY mode data connection for google-chrome-stable_current_amd64.deb (93320612 bytes).
+226 Transfer complete.
+93320612 bytes received in 7.95 secs (11.1970 MB/s)
+221 Goodbye.
+Connected to 172.20.32.144.
+220 (vsFTPd 3.0.3)
+331 Please specify the password.
+230 Login successful.
+Remote system type is UNIX.
+Using binary mode to transfer files.
+200 Switching to Binary mode.
+Local directory now /home/yph/Projects/VMCFI/benchmark/server
+250 Delete operation successful.
+local: google-chrome-stable_current_amd64.deb remote: google-chrome-stable_current_amd64.deb
+200 PORT command successful. Consider using PASV.
+150 Ok to send data.
+226 Transfer complete.
+93320612 bytes sent in 7.89 secs (11.2867 MB/s)
+221 Goodbye.
+Connected to 172.20.32.144.
+220 (vsFTPd 3.0.3)
+331 Please specify the password.
+230 Login successful.
+Remote system type is UNIX.
+Using binary mode to transfer files.
+200 Switching to Binary mode.
+Local directory now /home/yph/Projects/VMCFI/benchmark/server
+local: delpkg1 remote: google-chrome-stable_current_amd64.deb
+200 PORT command successful. Consider using PASV.
+150 Opening BINARY mode data connection for google-chrome-stable_current_amd64.deb (93320612 bytes).
+226 Transfer complete.
+93320612 bytes received in 7.95 secs (11.1939 MB/s)
+221 Goodbye.
+Connected to 172.20.32.144.
+220 (vsFTPd 3.0.3)
+331 Please specify the password.
+230 Login successful.
+Remote system type is UNIX.
+Using binary mode to transfer files.
+200 Switching to Binary mode.
+Local directory now /home/yph/Projects/VMCFI/benchmark/server
+250 Delete operation successful.
+local: google-chrome-stable_current_amd64.deb remote: google-chrome-stable_current_amd64.deb
+200 PORT command successful. Consider using PASV.
+150 Ok to send data.
+226 Transfer complete.
+93320612 bytes sent in 7.88 secs (11.2967 MB/s)
+221 Goodbye.
+Connected to 172.20.32.144.
+220 (vsFTPd 3.0.3)
+331 Please specify the password.
+230 Login successful.
+Remote system type is UNIX.
+Using binary mode to transfer files.
+200 Switching to Binary mode.
+Local directory now /home/yph/Projects/VMCFI/benchmark/server
+local: delpkg1 remote: google-chrome-stable_current_amd64.deb
+200 PORT command successful. Consider using PASV.
+150 Opening BINARY mode data connection for google-chrome-stable_current_amd64.deb (93320612 bytes).
+226 Transfer complete.
+93320612 bytes received in 7.94 secs (11.2020 MB/s)
+221 Goodbye.
+Connected to 172.20.32.144.
+220 (vsFTPd 3.0.3)
+331 Please specify the password.
+230 Login successful.
+Remote system type is UNIX.
+Using binary mode to transfer files.
+200 Switching to Binary mode.
+Local directory now /home/yph/Projects/VMCFI/benchmark/server
+250 Delete operation successful.
+local: google-chrome-stable_current_amd64.deb remote: google-chrome-stable_current_amd64.deb
+200 PORT command successful. Consider using PASV.
+150 Ok to send data.
+226 Transfer complete.
+93320612 bytes sent in 7.88 secs (11.2960 MB/s)
+221 Goodbye.
+Connected to 172.20.32.144.
+220 (vsFTPd 3.0.3)
+331 Please specify the password.
+230 Login successful.
+Remote system type is UNIX.
+Using binary mode to transfer files.
+200 Switching to Binary mode.
+Local directory now /home/yph/Projects/VMCFI/benchmark/server
+local: delpkg1 remote: google-chrome-stable_current_amd64.deb
+200 PORT command successful. Consider using PASV.
+150 Opening BINARY mode data connection for google-chrome-stable_current_amd64.deb (93320612 bytes).
+226 Transfer complete.
+93320612 bytes received in 7.96 secs (11.1867 MB/s)
+221 Goodbye.

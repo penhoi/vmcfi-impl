@@ -1,0 +1,1 @@
+savedcmd_/home/yph/Projects/VMCFI/system/kvmcfi-profiler/app/lbrpmu-cfi.mod := printf '%s\n'   dev.o lbrpmu.o | awk '!x[$$0]++ { print("/home/yph/Projects/VMCFI/system/kvmcfi-profiler/app/"$$0) }' > /home/yph/Projects/VMCFI/system/kvmcfi-profiler/app/lbrpmu-cfi.mod

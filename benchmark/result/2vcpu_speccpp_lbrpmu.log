@@ -1,0 +1,90 @@
+258.62user 0.19system 4:19.05elapsed 99%CPU (0avgtext+0avgdata 49308maxresident)k
+0inputs+184outputs (0major+11633minor)pagefaults 0swaps
+81.53user 0.33system 1:21.94elapsed 99%CPU (0avgtext+0avgdata 127860maxresident)k
+0inputs+8outputs (0major+32670minor)pagefaults 0swaps
+67.12user 1.59system 1:08.80elapsed 99%CPU (0avgtext+0avgdata 434352maxresident)k
+0inputs+8outputs (0major+113540minor)pagefaults 0swaps
+99.91user 0.94system 1:40.97elapsed 99%CPU (0avgtext+0avgdata 335252maxresident)k
+0inputs+0outputs (0major+97082minor)pagefaults 0swaps
+170.30user 0.44system 2:50.92elapsed 99%CPU (0avgtext+0avgdata 137724maxresident)k
+0inputs+0outputs (0major+41134minor)pagefaults 0swaps
+112.82user 0.51system 1:53.44elapsed 99%CPU (0avgtext+0avgdata 7196maxresident)k
+0inputs+10672outputs (0major+829minor)pagefaults 0swaps
+222.01user 17.77system 4:00.08elapsed 99%CPU (0avgtext+0avgdata 816064maxresident)k
+0inputs+125112outputs (0major+1759464minor)pagefaults 0swaps
+141.95user 1.44system 2:23.54elapsed 99%CPU (0avgtext+0avgdata 430812maxresident)k
+0inputs+0outputs (0major+124356minor)pagefaults 0swaps
+250.02user 0.63system 4:10.99elapsed 99%CPU (0avgtext+0avgdata 175784maxresident)k
+0inputs+968outputs (0major+46742minor)pagefaults 0swaps
+258.57user 0.14system 4:18.94elapsed 99%CPU (0avgtext+0avgdata 49308maxresident)k
+0inputs+184outputs (0major+11633minor)pagefaults 0swaps
+83.71user 0.32system 1:24.15elapsed 99%CPU (0avgtext+0avgdata 127860maxresident)k
+0inputs+8outputs (0major+32670minor)pagefaults 0swaps
+66.61user 1.55system 1:08.25elapsed 99%CPU (0avgtext+0avgdata 434352maxresident)k
+0inputs+8outputs (0major+113540minor)pagefaults 0swaps
+101.38user 0.96system 1:42.45elapsed 99%CPU (0avgtext+0avgdata 335252maxresident)k
+0inputs+0outputs (0major+97082minor)pagefaults 0swaps
+170.73user 0.43system 2:51.33elapsed 99%CPU (0avgtext+0avgdata 137724maxresident)k
+0inputs+0outputs (0major+41134minor)pagefaults 0swaps
+113.17user 0.53system 1:53.83elapsed 99%CPU (0avgtext+0avgdata 7196maxresident)k
+0inputs+10688outputs (0major+829minor)pagefaults 0swaps
+222.37user 17.69system 4:00.36elapsed 99%CPU (0avgtext+0avgdata 816064maxresident)k
+0inputs+125112outputs (0major+1759464minor)pagefaults 0swaps
+142.82user 1.36system 2:24.32elapsed 99%CPU (0avgtext+0avgdata 430812maxresident)k
+0inputs+0outputs (0major+124356minor)pagefaults 0swaps
+251.22user 0.47system 4:11.93elapsed 99%CPU (0avgtext+0avgdata 175784maxresident)k
+0inputs+968outputs (0major+46742minor)pagefaults 0swaps
+258.53user 0.19system 4:18.89elapsed 99%CPU (0avgtext+0avgdata 49308maxresident)k
+0inputs+184outputs (0major+11633minor)pagefaults 0swaps
+83.68user 0.45system 1:24.23elapsed 99%CPU (0avgtext+0avgdata 127860maxresident)k
+0inputs+8outputs (0major+32670minor)pagefaults 0swaps
+66.56user 1.52system 1:08.15elapsed 99%CPU (0avgtext+0avgdata 434352maxresident)k
+0inputs+8outputs (0major+113540minor)pagefaults 0swaps
+100.81user 0.97system 1:41.83elapsed 99%CPU (0avgtext+0avgdata 335252maxresident)k
+0inputs+0outputs (0major+97082minor)pagefaults 0swaps
+171.65user 0.37system 2:52.06elapsed 99%CPU (0avgtext+0avgdata 137724maxresident)k
+0inputs+0outputs (0major+41134minor)pagefaults 0swaps
+112.25user 0.52system 1:52.85elapsed 99%CPU (0avgtext+0avgdata 7196maxresident)k
+0inputs+10672outputs (0major+829minor)pagefaults 0swaps
+221.07user 17.78system 3:58.93elapsed 99%CPU (0avgtext+0avgdata 816064maxresident)k
+0inputs+125112outputs (0major+1759464minor)pagefaults 0swaps
+144.93user 1.35system 2:26.31elapsed 99%CPU (0avgtext+0avgdata 430812maxresident)k
+0inputs+0outputs (0major+124356minor)pagefaults 0swaps
+248.82user 0.47system 4:09.41elapsed 99%CPU (0avgtext+0avgdata 175784maxresident)k
+0inputs+968outputs (0major+46742minor)pagefaults 0swaps
+258.29user 0.12system 4:18.51elapsed 99%CPU (0avgtext+0avgdata 49308maxresident)k
+0inputs+184outputs (0major+11633minor)pagefaults 0swaps
+82.58user 0.35system 1:22.97elapsed 99%CPU (0avgtext+0avgdata 127860maxresident)k
+0inputs+8outputs (0major+32670minor)pagefaults 0swaps
+66.65user 1.59system 1:08.34elapsed 99%CPU (0avgtext+0avgdata 434352maxresident)k
+0inputs+8outputs (0major+113540minor)pagefaults 0swaps
+101.75user 0.96system 1:42.82elapsed 99%CPU (0avgtext+0avgdata 335252maxresident)k
+0inputs+0outputs (0major+97082minor)pagefaults 0swaps
+171.82user 0.40system 2:52.26elapsed 99%CPU (0avgtext+0avgdata 137724maxresident)k
+0inputs+0outputs (0major+41134minor)pagefaults 0swaps
+113.00user 0.50system 1:53.53elapsed 99%CPU (0avgtext+0avgdata 7196maxresident)k
+0inputs+10672outputs (0major+829minor)pagefaults 0swaps
+221.45user 18.05system 3:59.61elapsed 99%CPU (0avgtext+0avgdata 816064maxresident)k
+0inputs+125120outputs (0major+1759464minor)pagefaults 0swaps
+143.21user 1.33system 2:24.62elapsed 99%CPU (0avgtext+0avgdata 430812maxresident)k
+0inputs+0outputs (0major+124356minor)pagefaults 0swaps
+248.03user 0.46system 4:08.59elapsed 99%CPU (0avgtext+0avgdata 175784maxresident)k
+0inputs+968outputs (0major+46742minor)pagefaults 0swaps
+258.48user 0.17system 4:18.92elapsed 99%CPU (0avgtext+0avgdata 49308maxresident)k
+0inputs+184outputs (0major+11633minor)pagefaults 0swaps
+81.81user 0.41system 1:22.32elapsed 99%CPU (0avgtext+0avgdata 127860maxresident)k
+0inputs+8outputs (0major+32670minor)pagefaults 0swaps
+66.25user 1.53system 1:07.85elapsed 99%CPU (0avgtext+0avgdata 434352maxresident)k
+0inputs+8outputs (0major+113540minor)pagefaults 0swaps
+102.60user 0.98system 1:43.71elapsed 99%CPU (0avgtext+0avgdata 335252maxresident)k
+0inputs+0outputs (0major+97082minor)pagefaults 0swaps
+171.03user 0.40system 2:51.57elapsed 99%CPU (0avgtext+0avgdata 137724maxresident)k
+0inputs+0outputs (0major+41134minor)pagefaults 0swaps
+111.91user 0.48system 1:52.51elapsed 99%CPU (0avgtext+0avgdata 7196maxresident)k
+0inputs+10672outputs (0major+829minor)pagefaults 0swaps
+222.21user 17.85system 4:00.30elapsed 99%CPU (0avgtext+0avgdata 816064maxresident)k
+0inputs+125112outputs (0major+1759464minor)pagefaults 0swaps
+141.22user 1.25system 2:22.56elapsed 99%CPU (0avgtext+0avgdata 430812maxresident)k
+0inputs+0outputs (0major+124356minor)pagefaults 0swaps
+247.95user 0.52system 4:08.57elapsed 99%CPU (0avgtext+0avgdata 175784maxresident)k
+0inputs+968outputs (0major+46742minor)pagefaults 0swaps

@@ -1,0 +1,55 @@
+# Ignore object files, binaries, and other build artifacts
+*.o
+*.ko
+*.mod
+*.mod.*
+*.cmd
+.tmp_versions/
+Module.symvers
+modules.order
+Module.markers
+
+# Ignore kernel logs and debugging files
+*.dwo
+*.dwp
+
+# Ignore output directories commonly used in kernel module builds
+/build/
+*.out
+*.d
+*.a
+
+# Ignore editor swap files and temporary files
+*~
+*.swp
+*.swo
+
+# Ignore VSCode specific files
+.vscode/
+.vscode/*
+!.vscode/settings.json      # Optional: Keep project-specific settings
+
+# Ignore Makefile backups
+Makefile.bak
+Makefile~
+
+# Ignore cscope and ctags files
+cscope.*
+tags
+
+# Ignore patch and diff files
+*.diff
+*.patch
+
+# Ignore auto-generated config files
+.config
+.autoconf
+
+# Ignore compressed files
+*.gz
+*.bz2
+*.zip
+
+# Ignore logs
+*.log
+
